@@ -47,7 +47,7 @@ Brand and trust     █░░░░░░░░░░░░░░░░░░░
 | HIGH | No shipping details in product data | `products/ergonomic-office-chair.html:10` | 1.25 |
 | HIGH | No return policy in product data | `products/ergonomic-office-chair.html:10` | 1.25 |
 
-The first two findings are **one line** in `robots.txt`. The store owner had no idea.
+The first two findings are **one line** in `robots.txt`. They are easy to miss and quick to fix.
 
 ## Who it's for
 
