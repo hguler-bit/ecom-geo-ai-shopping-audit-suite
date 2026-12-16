@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="E-Commerce GEO and AI Shopping Audit Suite">
+<defs><linearGradient id="g" x2="1" y2="1"><stop offset="0" stop-color="#120b24"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+<rect width="1200" height="340" rx="20" fill="url(#g)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="60" y="84" font-size="22" letter-spacing="4" fill="#c4b5fd">E-COMMERCE GEO &amp; AI SHOPPING AUDIT SUITE</text>
+<text x="60" y="156" font-size="52" font-weight="700" fill="#f8fafc">Can ChatGPT find</text>
+<text x="60" y="218" font-size="52" font-weight="700" fill="#f8fafc">your store?</text>
+<text x="60" y="280" font-size="24" fill="#a5a1c2">Audit. Rewrite. Sell the fix to your client.</text>
+<g transform="translate(880,70)">
+<rect width="260" height="200" rx="16" fill="#1e1638"/>
+<text x="130" y="50" text-anchor="middle" font-size="19" fill="#a5a1c2">AI visibility score</text>
+<text x="130" y="135" text-anchor="middle" font-size="84" font-weight="700" fill="#f87171">33</text>
+<text x="130" y="172" text-anchor="middle" font-size="22" fill="#f87171">Weak</text>
+</g></g></svg>
